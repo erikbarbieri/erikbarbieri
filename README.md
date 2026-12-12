@@ -10,7 +10,7 @@ I'm currently working on some university drone research, writing software to see
 
 - [C-like Compiler](https://github.com/erikbarbieri/c-like-compiler) is my compiler I built from scratch! It takes code written in a small C-like language, turns it into x86-64 assembly.
 
-- [Mini-SIEM](https://github.com/capstone-shsu/mini-siem) is an application that takes security logs, looks for suspicious activity, and gives you a way to investigate what happened.
+- [Mini-SIEM](https://github.com/capstone-shsu/mini-siem) is a full-stack app that takes security logs, looks for suspicious activity, and gives you a way to investigate what happened.
 
 - [Parking Permit Automation](https://github.com/erikbarbieri/parking-permit-automation) I got towed during a three-hour gap between my free parking permits and had to pay $200. :( Naturally, I wrote a program to automatically register and renew my permits and send me screenshots of them through Discord.
 
