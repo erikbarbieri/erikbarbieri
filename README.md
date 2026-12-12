@@ -12,7 +12,7 @@ I'm currently working on some university drone research, writing software to see
 
 - [Mini-SIEM](https://github.com/capstone-shsu/mini-siem) is an application that takes security logs, looks for suspicious activity, and gives you a way to investigate what happened.
 
-- [Parking Permit Automation](https://github.com/erikbarbieri/parking-permit-automation) I got towed during a three-hour gap between my free parking permits and had to pay $200. :( Naturally, I wrote a program to automatically register and renew my permits and send me screenshots of them through Discord. I ended up using it for about a year!
+- [Parking Permit Automation](https://github.com/erikbarbieri/parking-permit-automation) I got towed during a three-hour gap between my free parking permits and had to pay $200. :( Naturally, I wrote a program to automatically register and renew my permits and send me screenshots of them through Discord.
 
 ## GitHub in numbers
 
