@@ -1,0 +1,53 @@
+name: Refresh profile cards
+
+on:
+  schedule:
+    - cron: "23 6 * * *"
+  workflow_dispatch:
+  push:
+    branches: ["**"]
+    paths: [".github/workflows/profile-cards.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref_type == 'branch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Generate activity card
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&custom_title=GitHub%20activity&show_icons=true&hide_rank=true&disable_animations=true&theme_light=light_github&theme_dark=dark_github
+          path: profile/activity.svg
+          core_version: "" # Use the renderer from the action's lockfile.
+          fail_on_error: true
+          token: ${{ github.token }}
+
+      - name: Generate languages card
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&custom_title=Languages%20by%20code%20size&layout=compact&langs_count=10&disable_animations=true&theme_light=light_github&theme_dark=dark_github
+          path: profile/languages.svg
+          core_version: ""
+          fail_on_error: true
+          token: ${{ github.token }}
+
+      - name: Commit changed cards
+        run: |
+          git add -- profile/activity.svg profile/languages.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh profile cards"
+          git push
