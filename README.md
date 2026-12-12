@@ -2,7 +2,7 @@
 
 I've been programming for fun since 7th grade when I learned how to program on my TI-84 calculator.
 
-I'm currently working on some university drone research, writing software to see how drones react when the information from their sensors is wrong. Getting it working in a simulation and then seeing it work on an actual drone is a lot of fun!
+I'm currently working on some university drone research, writing software and flying the drone to collect data on how drones react when the information from their sensors is wrong. Getting it working in a simulation and then seeing it work on the actual drone is a lot of fun!
 
 ## A few things I've built
 
