@@ -27,7 +27,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&custom_title=GitHub%20activity&show_icons=true&hide_rank=true&disable_animations=true&theme_light=light_github&theme_dark=dark_github
+          options: username=${{ github.repository_owner }}&custom_title=GitHub%20activity&show_icons=true&hide_rank=true&hide=issues&disable_animations=true&theme_light=light_github&theme_dark=dark_github
           path: profile/activity.svg
           core_version: "" # Use the renderer from the action's lockfile.
           fail_on_error: true
