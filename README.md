@@ -8,7 +8,7 @@ I'm currently working on a drone research project where I write software and fly
 
 - [Encrypted Occupancy Counter](https://github.com/embedded-shsu/encrypted-occupancy-counter) is a system that counts people entering and leaving a room using two microcontrollers wirelessly.
 
-- [C-like Compiler](https://github.com/erikbarbieri/c-like-compiler) is a compiler I built from scratch! It takes code written in a small C-like language, turns it into x86-64 assembly.
+- [C-like Compiler](https://github.com/erikbarbieri/c-like-compiler) is a compiler I built from scratch! It takes code written in a small C-like language and turns it into x86-64 assembly.
 
 - [Mini-SIEM](https://github.com/capstone-shsu/mini-siem) is a full-stack app that takes security logs, looks for suspicious activity, and gives you a way to investigate what happened.
 
