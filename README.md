@@ -18,4 +18,5 @@ I'm currently working on some university drone research, writing software to see
 
 ![GitHub activity: stars, commits, pull requests, issues, and contributions](./profile/activity.svg)
 ![Top languages in my public, non-fork personal repositories, ranked by code size](./profile/languages.svg)
+
 *README inspiration shamelessly yoinked from [my brother](https://github.com/dantebarbieri).*
